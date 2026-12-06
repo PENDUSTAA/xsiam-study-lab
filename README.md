@@ -8,4 +8,4 @@ Practice questions for the Palo Alto Networks Certified XSIAM Engineer exam.
 
 Practice questions are unofficial; verify against Palo Alto Networks documentation.
 
-Created by Ts. Muhamad Amirul Wazi bin Muhammad Akmar.
+Created by Ts. Amirul Wazi.
