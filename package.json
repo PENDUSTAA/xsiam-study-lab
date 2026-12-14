@@ -1,0 +1,5 @@
+{
+  "name": "xsiam-study-lab",
+  "private": true,
+  "engines": { "node": ">=18" }
+}

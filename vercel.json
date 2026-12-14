@@ -1,4 +1,37 @@
 {
   "cleanUrls": true,
-  "headers": [{"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}]}]
+  "functions": {
+    "api/data.js": {
+      "includeFiles": "private/**"
+    },
+    "api/progress.js": {
+      "includeFiles": "private/**"
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/private/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
 }
